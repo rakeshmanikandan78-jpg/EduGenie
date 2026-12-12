@@ -67,7 +67,7 @@ Keep the content clear, practical, measurable, and suitable for students.
 """
 
         response = client.models.generate_content(
-            model="gemini-2.5-flash",
+            model="gemini-3.5-flash",
             contents=prompt,
         )
 
